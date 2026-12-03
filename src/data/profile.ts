@@ -35,10 +35,14 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   { period: '2022 ~ 2023', org: '中和流行音樂社16th', role: '器材' },
-  { period: '2024 ~ present', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '工人/講師/隊輔' },
   { period: '2025 ~ 2026', org: '逢甲大學黑客社 12th', role: '學術' },
   { period: '2026 May', org: 'CCCTF 中部聯合資安競賽', role: '總召' },
   { period: '2026 ~ present', org: '逢甲大學黑客社 13th', role: '社長', highlight: true },
+  { period: '2024', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '助教' },
+  { period: '2024', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '講師' },
+  { period: '2025', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '講師' },
+  { period: '2025', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '講師/隊輔' },
+  { period: '2026', org: 'APCS 模擬測驗團隊 x APCS Guide 聯合營隊', role: '講師/隊輔' },
   { period: '2026 September', org: 'AIS3 新型態資安實務暑期課程', role: '結業' },
 ];
 
@@ -54,6 +58,8 @@ export const teaching: TeachingTopic[] = [
   { topic: '逆向工程基礎', context: '逢甲大學黑客社', course: '那些年我們一起逆的程式' },
   { topic: 'Android 逆向工程', context: '逢甲大學黑客社', course: '對綠色機器人使用逆向吧' },
   { topic: '逆向工程', context: 'AIS3 中區資安體驗營' },
+  { topic: 'Linux 雙系統', context: '朝陽大學開源技術社' },
+  { topic: 'CPE 特訓班', context: '逢甲大學黑客社'},
 ];
 
 /**
@@ -72,6 +78,7 @@ export const community: CommunityItem[] = [
   { event: 'SITCON 2026', role: '會眾' },
   { event: 'HITCON 2026', role: '會眾' },
   { event: 'COSCUP 2026', role: '會眾' },
+  { event: 'AWS Community Day 2026', role: '會眾' },
 ];
 
 /** 檢定：沒有時間軸概念，單獨一區。 */
@@ -85,14 +92,19 @@ export const certifications: Certification[] = [
 export const contests: Entry[] = [
   { year: '2022', text: '新北市學科能力競賽 資訊科 佳作' },
   { year: '2023', text: '新北市學科能力競賽 資訊科 佳作' },
+  { year: '2024', text: '2024臺北秋季程式設計節大黑客松 參賽 "欸冷的南極冰龍吃起司"' },
   { year: '2024', text: 'NCPC rk.115 "起司電神帶我飛orz"' },
+  { year: '2025', text: '第55屆中區分區技能競賽 網路安全職類 參賽' },
+  { year: '2025', text: 'AIS3 MyFirstCTF 參賽 "起司好吃"' },
   { year: '2025', text: 'PUPC 銀獎 "cheeseOMG"' },
   { year: '2025', text: 'NCPC rk.56 "Cheese Burger"' },
   { year: '2025', text: 'TOPC rk.188 "Cheese Burger"' },
   { year: '2025', text: '神盾盃 Quals rk.10 Final rk.7 "宵夜吃什麼"' },
+  { year: '2025', text: '第56屆中區分區技能競賽 網路安全職類 參賽' },
   { year: '2026', text: 'AIS3 Pre-Exam rk.170 "cheese_ge"' },
   { year: '2026', text: 'PUPC 金獎 "Strawberrry"', highlight: true },
   { year: '2026', text: 'TOPC rk.67 銅獎 "Strawberrry"' },
+  { year: '2026', text: '2026臺北秋季程式設計節大黑客松 參賽 "南極陽光龍吃白色起司"' },
 ];
 
 export const performances: Entry[] = [
